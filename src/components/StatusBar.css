@@ -1,0 +1,46 @@
+.statusbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 12px;
+  height: 26px;
+  background: #252526;
+  border-top: 1px solid #1a1a1a;
+  font-size: 11px;
+  color: #858585;
+  overflow: hidden;
+  user-select: none;
+}
+
+.statusbar__path {
+  max-width: 500px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #9d9d9d;
+}
+
+.statusbar__spacer {
+  flex: 1;
+}
+
+.statusbar__unsaved {
+  color: #e8a03c;
+}
+
+.statusbar__saved {
+  color: #4caf50;
+}
+
+.statusbar__hint {
+  color: #666;
+}
+
+.statusbar__scale {
+  color: #7c9df7;
+  font-weight: 600;
+  cursor: default;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: rgba(124, 157, 247, 0.1);
+}

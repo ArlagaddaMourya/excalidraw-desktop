@@ -1,0 +1,44 @@
+Excalidraw Desktop
+Copyright (c) 2026 Mourya Arlagadda
+
+This software is built on top of the following open-source projects:
+
+-------------------------------------------------------------------------------
+Excalidraw
+https://github.com/excalidraw/excalidraw
+Copyright (c) 2020-present Excalidraw contributors
+Licensed under the MIT License
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+-------------------------------------------------------------------------------
+Tauri
+https://github.com/tauri-apps/tauri
+Copyright (c) 2019-present Tauri Programme within The Commons Conservancy
+Licensed under the MIT License and Apache License 2.0
+
+-------------------------------------------------------------------------------
+React
+https://github.com/facebook/react
+Copyright (c) Meta Platforms, Inc. and affiliates
+Licensed under the MIT License
+
+-------------------------------------------------------------------------------
+Vite
+https://github.com/vitejs/vite
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+Licensed under the MIT License
+
+-------------------------------------------------------------------------------

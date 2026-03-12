@@ -1,0 +1,142 @@
+.menubar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 8px;
+  height: 40px;
+  background: #2c2c2c;
+  border-bottom: 1px solid #1a1a1a;
+  user-select: none;
+  z-index: 100;
+}
+
+.menubar__logo {
+  color: #7c9df7;
+  display: flex;
+  align-items: center;
+  margin-right: 4px;
+  flex-shrink: 0;
+}
+
+.menubar__menus {
+  display: flex;
+  gap: 2px;
+}
+
+/* ── Menu trigger button ── */
+.menu {
+  position: relative;
+}
+
+.menu__trigger {
+  background: transparent;
+  border: none;
+  color: #d4d4d4;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: inherit;
+  line-height: 1;
+  transition: background 0.1s;
+  white-space: nowrap;
+}
+
+.menu__trigger:hover,
+.menu__trigger--active {
+  background: #3a3a3a;
+  color: #ffffff;
+}
+
+/* ── Dropdown ── */
+.menu__dropdown {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  min-width: 230px;
+  background: #2c2c2c;
+  border: 1px solid #444;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  padding: 4px;
+  list-style: none;
+  z-index: 200;
+}
+
+.menu__dropdown li button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #d4d4d4;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: inherit;
+  text-align: left;
+  gap: 24px;
+  transition: background 0.1s;
+  white-space: nowrap;
+}
+
+.menu__dropdown li button:hover {
+  background: #3d5a9e;
+  color: #ffffff;
+}
+
+/* Dangerous actions (e.g. Clear Canvas) */
+.menu__item--danger {
+  color: #e57373 !important;
+}
+.menu__item--danger:hover {
+  background: #7a1c1c !important;
+  color: #ffb3b3 !important;
+}
+
+.menu__separator {
+  height: 1px;
+  background: #444;
+  margin: 4px 0;
+}
+
+/* Section label — non-interactive hint text above a group */
+.menu__section-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #666;
+  padding: 6px 12px 2px;
+  pointer-events: none;
+}
+
+kbd {
+  font-family: inherit;
+  font-size: 11px;
+  color: #888;
+  white-space: nowrap;
+}
+
+.menu__dropdown li button:hover kbd {
+  color: #bbb;
+}
+
+/* ── Centre title ── */
+.menubar__title {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+  pointer-events: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0 80px;
+}
+
+.menubar__dirty {
+  color: #e8a03c;
+}
